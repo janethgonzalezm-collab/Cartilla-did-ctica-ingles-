@@ -1,0 +1,6 @@
+{
+  "name": "Spelling Master - IE MOVA",
+  "description": "Aplicación educativa gamificada de deletreo en inglés para grado sexto en la IE MOVA, por el profe Jose Jorge Muñoz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
